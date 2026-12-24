@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Task Dashboard</title>
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="dashboard">
+    <h1>Study Task Dashboard</h1>
+    <div class="controls">
+      <label for="statusFilter">Show tasks:</label>
+      <select id="statusFilter">
+        <option value="all">All</option>
+        <option value="pending">Pending</option>
+        <option value="completed">Completed</option>
+      </select>
+      <button id="completeAll" type="button">Mark all completed</button>
+      <button id="resetTasks" type="button">Reset tasks</button>
+    </div>
+    <p id="summary" aria-live="polite"></p>
+    <p id="message" role="status"></p>
+    <ul id="taskList"></ul>
+  </main>
+</body>
+</html>

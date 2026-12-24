@@ -1,0 +1,53 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    padding: 40px 20px;
+    background: #f1f5f9;
+    color: #17233b;
+    font: 16px/1.5 Arial, sans-serif;
+}
+.dashboard {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px;
+    background: white;
+    border: 1px solid #dbe3ef;
+    border-radius: 14px;
+}
+h1 { margin: 0 0 24px; font-size: 30px; }
+.controls { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+label { font-weight: bold; }
+select, button {
+    font: inherit;
+    padding: 10px 14px;
+    border: 1px solid #a6b6ce;
+    border-radius: 6px;
+    background: white;
+    color: #17233b;
+}
+button { cursor: pointer; font-weight: bold; }
+#completeAll { background: #1d4ed8; border-color: #1d4ed8; color: white; }
+#completeAll:hover { background: #173da8; }
+#resetTasks:hover { background: #e8eef7; }
+#summary {
+    padding: 16px;
+    background: #e9f1ff;
+    border-radius: 8px;
+    margin: 24px 0 12px;
+    font-size: 19px;
+    font-weight: bold;
+}
+#message { color: #526077; margin: 0 0 12px; }
+#message:empty { display: none; }
+#taskList { padding: 0; list-style: none; margin: 0; }
+#taskList li {
+    border-bottom: 1px solid #dbe3ef;
+    padding: 16px 12px;
+    overflow-wrap: anywhere;
+}
+#taskList li:last-child { border-bottom: 0; }
+@media (max-width: 500px) {
+    body { padding: 16px 12px; }
+    .dashboard { padding: 20px; }
+    h1 { font-size: 25px; }
+}
