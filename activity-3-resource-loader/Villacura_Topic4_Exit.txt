@@ -1,0 +1,9 @@
+1. The closure retains the local count variable in makeCounter(). The returned function keeps access to that variable even after makeCounter finishes, so each accepted request increments the previous value.
+
+2. B is synchronous, so it runs before the current handler yields. C is a promise microtask, which runs before the timer task D once the synchronous code finishes.
+
+3. Await pauses the async submit handler at the request, not the entire page. The response button can still receive clicks and update its own counter while the request is pending.
+
+4. Catch runs when the request rejects and displays the error message. Finally runs whether the request succeeds or fails, resetting busy and enabling the load button again.
+
+5. Extends lets TimedResource inherit from Resource. Super(title) calls the parent constructor to initialize the title, while super.describe() gets the parent label so the override can add the minutes.
